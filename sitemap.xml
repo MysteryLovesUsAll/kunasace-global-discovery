@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/lexi.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/press-room.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/field-notes.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/soundworld.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/community.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/press-room.html</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/field-notes.html</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/soundworld.html</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/community.html</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/lexi.html</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/for-curators.html</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/editorial-one-sheet.html</loc></url>
+<url><loc>https://mysterylovesusall.github.io/kunasace-global-discovery/listening-map.html</loc></url>
 </urlset>
